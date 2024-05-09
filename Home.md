@@ -12,7 +12,7 @@ Full details on https://austinyachtclub.net/racing-overview/
 | Date          | Race          | Weather       | Crew          |
 | ------------- | ------------- | ------------- | ------------- |
 | 05/04/2024    | Spring Series | 10-20kts, wet | Eric, Andy    |
-| 05/10/2024    | Beer Can      | TBD           |               |
+| 05/10/2024    | Beer Can      | 7.3-14        |               |
 | 05/17/2024    | Beer Can      | TBD           |               |
 | 05/18/2024    | Governor's Cup| TBD           |               |
 | 05/19/2024    | Governor's Cup| TBD           |               |
