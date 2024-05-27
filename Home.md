@@ -4,10 +4,10 @@ Welcome to the boat wiki!
 
 Full details on https://austinyachtclub.net/racing-overview/
 
-- Spring series are on Sunday 12:30pm-5pm
-- Beer cans are Friday nights from 6pm-9pm
+- Spring series are on Sunday 12:30pm-5pm (leaving dock no later than noon)
+- Beer cans are Friday nights from 7pm-9pm (leaving dock no later than 6:30pm)
 - Summer series will be on Saturday 10am-3pm
-- Governor's cup is an all weekend thing, trying to get an idea of actual racing schedule.
+- Governor's cup will be 12:30pm to 5pm (leaving dock no later than noon)
 
 | Date          | Race          | Weather       | Crew          |
 | ------------- | ------------- | ------------- | ------------- |
