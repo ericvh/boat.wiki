@@ -12,11 +12,10 @@ Full details on https://austinyachtclub.net/racing-overview/
 | Date          | Race          | Weather       | Crew          |
 | ------------- | ------------- | ------------- | ------------- |
 | 05/04/2024    | Spring Series | 10-20kts, wet | Eric, Andy    |
-| 05/10/2024    | Beer Can      | 7.3-14        |               |
-| 05/17/2024    | Beer Can      | TBD           |               |
-| 05/18/2024    | Governor's Cup| TBD           |               |
-| 05/19/2024    | Governor's Cup| TBD           |               |
-| 05/24/2024    | Beer Can      | TBD           |               |
-| 05/25/2024    | Single Handed | TBD           | Eric          |
-| 05/31/2024    | Beer Can      | TBD           |               |
-| 06/01/2024    | Summer Series | TBD           |               |
+| 05/25/2024    | Single Handed | 10 kts        | Eric          |
+| 05/31/2024    | Beer Can      | 8-22 kts      | TBD           |
+| 06/01/2024    | Gov Cup.      | 5-12 kts      | Eric, Peggy   |
+| 06/08/2024    | Summer Series | TBD           |               |
+| 06/15/2024    | Summer Series | TBD           |               |
+| 06/22/2024    | Summer Series | TBD           | Race Committee|
+| 06/29/2024    | Summer Series | TBD           |               |
