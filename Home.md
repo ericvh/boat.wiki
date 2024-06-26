@@ -10,7 +10,7 @@ Full details on https://austinyachtclub.net/racing-overview/
 - Governor's cup will be 12:30pm to 5pm (leaving dock no later than noon)
 
 | Date          | Race          | Weather       | Crew          | Place |
-| ------------- | ------------- | ------------- | ------------- |.      |
+| ------------- | ------------- | ------------- | ------------- |-----  |
 | 06/08/2024    | Summer Series | TBD           | Dana, Steve, Andrew | Second|
 | 06/15/2024    | Summer Series | TBD           | Solo          | Second|
 | 06/22/2024    | Summer Series | TBD           | Race Committee| -     |
