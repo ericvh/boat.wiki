@@ -9,13 +9,11 @@ Full details on https://austinyachtclub.net/racing-overview/
 - Summer series will be on Saturday 10am-3pm
 - Governor's cup will be 12:30pm to 5pm (leaving dock no later than noon)
 
-| Date          | Race          | Weather       | Crew          |
-| ------------- | ------------- | ------------- | ------------- |
-| 05/04/2024    | Spring Series | 10-20kts, wet | Eric, Andy    |
-| 05/25/2024    | Single Handed | 10 kts        | Eric          |
-| 05/31/2024    | Beer Can      | 8-22 kts      | TBD           |
-| 06/01/2024    | Gov Cup.      | 5-12 kts      | Eric, Peggy, Andrew   |
-| 06/08/2024    | Summer Series | TBD           |               |
-| 06/15/2024    | Summer Series | TBD           |               |
-| 06/22/2024    | Summer Series | TBD           | Race Committee|
-| 06/29/2024    | Summer Series | TBD           |               |
+| Date          | Race          | Weather       | Crew          | Place |
+| ------------- | ------------- | ------------- | ------------- |.      |
+| 06/08/2024    | Summer Series | TBD           | Dana, Steve, Andrew | Second|
+| 06/15/2024    | Summer Series | TBD           | Solo          | Second|
+| 06/22/2024    | Summer Series | TBD           | Race Committee| -     |
+| 06/29/2024    | Summer Series | 10 / 20       | Peggy         |       |
+| 07/13/2024    | Summer Series | TBD           | Out of Town   |      |
+| 08/20/2024    | Summer Series | TBD           |               | |
