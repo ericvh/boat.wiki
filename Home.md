@@ -13,7 +13,7 @@ Full details on https://austinyachtclub.net/racing-overview/
 
 | Date          | Race        | Weather       | Crew          | Place |
 | ------------- | ----------- | ------------- | ------------- |------ |
-| 08/16/2024    | Beer Can    | 5-10 kgs 95 F |               |       |
+| 08/16/2024    | Beer Can    | 5-10 kts 95 F |               |       |
 | 08/23/2024    | Beer Can    | TBD           |               |       |
 | 08/30/2024    | Beer Can    | TBD           |               |       |
 | 09/06/2024    | Beer Can    | TBD           |               |       |
