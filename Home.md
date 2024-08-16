@@ -28,3 +28,6 @@ Full details on https://austinyachtclub.net/racing-overview/
 | 11/03/2024    | Fall Series | TBD           |               |       |
 | 11/10/2024    | Fall Series | TBD           |               |       |
 
+# Where to Meet
+
+Boat is on Dock 5, Slip 20.  Will usually go up to clubhouse up to an an hour before start and then will go down to setup boat.
