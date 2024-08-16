@@ -1,5 +1,8 @@
 Welcome to the boat wiki!
 
+![image](https://github.com/user-attachments/assets/c617c8da-cd9a-40e6-bac8-8b376686c954)
+
+
 # Racing Schedule
 
 Full details on https://austinyachtclub.net/racing-overview/
