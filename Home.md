@@ -12,10 +12,10 @@ Full details on ( https://austinyachtclub.net/racing-overview/ )
 - Send me an email or put an issue in [here](https://github.com/ericvh/boat/issues/new?assignees=ericvh&labels=Crew&projects=&template=crew-request.md&title=%5BCREW%5D+%3Cname%3E+%3Cdate%28s%29%3E) if you are interested in crewing.
 
 
-| Date          | Race        | Weather       | Crew          | Place |
+| Date          | Race        | Weather       | Crew          | Notes |
 | ------------- | ----------- | ------------- | ------------- |------ |
 | 08/16/2024    | Beer Can    | 5-10 kts 95 F | Istvan              |       |
-| 08/23/2024    | Beer Can    | TBD           | Fabio?              |       |
+| 08/23/2024    | Beer Can    | 5.5-7.4       | Fabio?              |       |
 | 08/30/2024    | Beer Can    | TBD           |               |       |
 | 09/06/2024    | Beer Can    | TBD           |               |       |
 | 09/13/2024    | Beer Can    | TBD           |               |       |
