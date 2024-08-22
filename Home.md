@@ -15,7 +15,7 @@ Full details on ( https://austinyachtclub.net/racing-overview/ )
 | Date          | Race        | Weather       | Crew          | Notes |
 | ------------- | ----------- | ------------- | ------------- |------ |
 | 08/16/2024    | Beer Can    | 5-10 kts 95 F | Istvan              |       |
-| 08/23/2024    | Beer Can    | 5.5-7.4       | Fabio?              |       |
+| 08/23/2024    | Beer Can    | 5.5-7.4 kgs 93 F      | Fabio?              |       |
 | 08/30/2024    | Beer Can    | TBD           |               |       |
 | 09/06/2024    | Beer Can    | TBD           |               |       |
 | 09/13/2024    | Beer Can    | TBD           |               |       |
