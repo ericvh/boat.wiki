@@ -16,9 +16,8 @@ Full details on ( https://austinyachtclub.net/racing-overview/ )
 | ------------- | ----------- | ------------- | ------------- |------ |
 | 08/16/2024    | Beer Can    | 5-10 kts 95 F | Istvan              |       |
 | 08/23/2024    | Beer Can    | 5.5-7.4 kts 93 F | Fabio?              | Cancelled Lightning       |
-| 08/30/2024    | Beer Can    | 4-8 kts 85 F  |               | Iffy wind forecast      |
-| 09/06/2024    | Beer Can    | TBD           |               |       |
-| 09/13/2024    | Beer Can    | TBD           |               |       |
+| 08/30/2024    | Beer Can    | 4-8 kts 85 F  | Solo              | Iffy wind forecast      |
+| 09/06/2024    | Beer Can    | 7-9 kts 86F   |               |       |
 | 09/15/2024    | Fall Series | TBD           |               |       |
 | 09/22/2024    | Fall Series | TBD           |               |       |
 | 09/29/2024    | Fall Series | TBD           |               |       |
