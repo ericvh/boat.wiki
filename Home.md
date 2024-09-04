@@ -7,7 +7,7 @@ Welcome to the boat wiki!
 
 Full details on ( https://austinyachtclub.net/racing-overview/ )
 
-- Fall series are on Sunday 12:30pm-5pm (leaving dock no later than noon)
+- Fall series are on Sunday 1:30pm-5pm (leaving dock no later than noon)
 - Beer cans are Friday nights from 6pm-9pm (leaving dock no later than 6:30pm (for July/Aug) or leaving 6:00pm for Sept.)
 - Send me an email or put an issue in [here](https://github.com/ericvh/boat/issues/new?assignees=ericvh&labels=Crew&projects=&template=crew-request.md&title=%5BCREW%5D+%3Cname%3E+%3Cdate%28s%29%3E) if you are interested in crewing.
 
@@ -17,8 +17,10 @@ Full details on ( https://austinyachtclub.net/racing-overview/ )
 | 08/16/2024    | Beer Can    | 5-10 kts 95 F | Istvan              |       |
 | 08/23/2024    | Beer Can    | 5.5-7.4 kts 93 F | Fabio?              | Cancelled Lightning       |
 | 08/30/2024    | Beer Can    | 4-8 kts 85 F  | Solo              | Iffy wind forecast      |
-| 09/06/2024    | Beer Can    | 7-9 kts 86F   |               |       |
-| 09/15/2024    | Fall Series | TBD           |               |       |
+| 09/06/2024    | Beer Can    | 7-9 kts 86F   |               | At dock by 6:00 for 6:34:48 PM start      |
+| 09/13/2024    | Beer Can    |    |               | At dock by 6:00 for 6:34:48 PM start |
+| 09/13/2024    | Moon Burn    |   |               | 8p Warning signal      |
+| 09/15/2024    | Fall Series | TBD           |               | At dock by 1pm for 1:30 warning signal       |
 | 09/22/2024    | Fall Series | TBD           |               |       |
 | 09/29/2024    | Fall Series | TBD           |               |       |
 | 10/13/2024    | Fall Series | TBD           |               |       |
