@@ -22,7 +22,7 @@ Full details on ( https://austinyachtclub.net/racing-overview/ )
 | 09/15/2024    | Fall Series | TBD           |               | at club at noon for briefing.  Leaving dock by 1pm for 1:30 warning signal       |
 | 09/22/2024    | Fall Series | TBD           |               |       |
 | 09/29/2024    | Fall Series | TBD           |               |       |
-| 10/13/2024    | Fall Series | TBD           |               |       |
+| 10/13/2024    | Fall Series | TBD           |               | PRF Race Committee - so likely not racing       |
 | 10/20/2024    | Fall Series | TBD           |               |       |
 | 10/26/2024    | Round The Bend Regatta | TBD |              |       |    
 | 10/27/2024    | Round The Bend Regatta | TBD |              |       |        
