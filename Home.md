@@ -19,15 +19,15 @@ Full details on ( https://austinyachtclub.net/racing-overview/ )
 | 08/30/2024    | Beer Can    | 4-8 kts 85 F  | Solo              | Iffy wind forecast      |
 | 09/06/2024    | Beer Can    | 7-9 kts 86F   | Solo              | At dock by 6:00 for 6:34:48 PM start      |
 | 09/13/2024    | Beer Can    |    |               | Wind looks iffy right now - so likely not going out |
-| 09/15/2024    | Fall Series | TBD           |               | at club at noon for briefing.  Leaving dock by 1pm for 1:30 warning signal       |
-| 09/22/2024    | Fall Series | TBD           |               |       |
+| 09/15/2024    | Fall Series | TBD           | Gabe              | at club at noon for briefing.  Leaving dock by 1pm for 1:30 warning signal       |
+| 09/22/2024    | Fall Series | TBD           | Gabe              |       |
 | 09/29/2024    | Fall Series | TBD           |               |       |
 | 10/13/2024    | Fall Series | TBD           |               | PRF Race Committee - so likely not racing       |
-| 10/20/2024    | Fall Series | TBD           |               |       |
+| 10/20/2024    | Fall Series | TBD           | Gabe              |       |
 | 10/26/2024    | Round The Bend Regatta | TBD |              |       |    
 | 10/27/2024    | Round The Bend Regatta | TBD |              |       |        
-| 11/03/2024    | Fall Series | TBD           |               |       |
-| 11/10/2024    | Fall Series | TBD           |               | Likely traveling, so may not race.      |
+| 11/03/2024    | Fall Series | TBD           | Gabe              |       |
+| 11/10/2024    | Fall Series | TBD           |               | Likely traveling, so not racing      |
 
 # Where to Meet
 
