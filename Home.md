@@ -17,10 +17,9 @@ Full details on ( https://austinyachtclub.net/racing-overview/ )
 | 08/16/2024    | Beer Can    | 5-10 kts 95 F | Istvan              |       |
 | 08/23/2024    | Beer Can    | 5.5-7.4 kts 93 F | Fabio?              | Cancelled Lightning       |
 | 08/30/2024    | Beer Can    | 4-8 kts 85 F  | Solo              | Iffy wind forecast      |
-| 09/06/2024    | Beer Can    | 7-9 kts 86F   |               | At dock by 6:00 for 6:34:48 PM start      |
-| 09/13/2024    | Beer Can    |    |               | At dock by 6:00 for 6:34:48 PM start |
-| 09/13/2024    | Moon Burn    |   |               | 8p Warning signal      |
-| 09/15/2024    | Fall Series | TBD           |               | At dock by 1pm for 1:30 warning signal       |
+| 09/06/2024    | Beer Can    | 7-9 kts 86F   | Solo              | At dock by 6:00 for 6:34:48 PM start      |
+| 09/13/2024    | Beer Can    |    |               | Wind looks iffy right now - so likely not going out |
+| 09/15/2024    | Fall Series | TBD           |               | at club at noon for briefing.  Leaving dock by 1pm for 1:30 warning signal       |
 | 09/22/2024    | Fall Series | TBD           |               |       |
 | 09/29/2024    | Fall Series | TBD           |               |       |
 | 10/13/2024    | Fall Series | TBD           |               |       |
