@@ -20,7 +20,7 @@ Full details on ( https://austinyachtclub.net/racing-overview/ )
 | 09/06/2024    | Beer Can    | 7-9 kts 86F   | Solo              | At dock by 6:00 for 6:34:48 PM start      |
 | ~~09/13/2024~~    | ~~Beer Can~~    | ~~5-10 kts 95F~~   |               | __Not Sailing__ |
 | 09/15/2024    | Fall Series | TBD           | Istvan              | at club at noon for briefing.  Leaving dock by 1pm for 1:30 warning signal       |
-| 09/22/2024    | Fall Series | 6-15 its 90F  | Istvan, Guillermo?, Fabio?  |       |
+| 09/22/2024    | Fall Series | 6-15 its 90F  | Istvan  | 4th place PRF-B, 2nd place C-25s      |
 | 09/29/2024    | Fall Series | TBD           | Istvan              |       |
 | 10/13/2024    | Fall Series | TBD           |               | __PRF Race Committee - so likely not racing__       |
 | 10/20/2024    | Fall Series | TBD           |              |       |
