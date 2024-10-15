@@ -27,7 +27,7 @@ Full details on ( https://austinyachtclub.net/racing-overview/ )
 | 10/26/2024    | Round The Bend Regatta | TBD |              |       |    
 | 10/27/2024    | Round The Bend Regatta | TBD |              |       |        
 | 11/03/2024    | Fall Series | TBD           |              |       |
-| 11/10/2024    | Fall Series | TBD           |               | __Likely traveling, so not racing__      |
+| 11/10/2024    | Fall Series | TBD           |               |       |
 
 # Where to Meet
 
