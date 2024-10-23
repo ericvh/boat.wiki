@@ -25,7 +25,7 @@ Full details on ( https://austinyachtclub.net/racing-overview/ )
 | 10/13/2024    | Fall Series | TBD           |               | __PRF Race Committee - no race__       |
 | 10/20/2024    | Fall Series | Light and Shifty | Guilermo      |       |
 | 10/26/2024    | Round The Bend Regatta | <4kts | Magan?  Bridget?             |  :(     |    
-| 10/27/2024    | Round The Bend Regatta | 4-5kts | Guilermo |       |        
+| 10/27/2024    | Round The Bend Regatta | 4-5kts | Guilermo, Magan? | May be Saturday only, waiting to hear from RC       |        
 | 11/03/2024    | Fall Series | TBD           |              |       |
 | 11/10/2024    | Fall Series | TBD           |               |       |
 | 11/23/2024    | Wild Turkey | TBD | | TBD - may not be in town |
