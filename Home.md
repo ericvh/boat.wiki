@@ -23,12 +23,12 @@ Full details on ( https://austinyachtclub.net/racing-overview/ )
 | 09/22/2024    | Fall Series | 6-15 kts 90F  | Istvan  | 4th place PRF-B, 2nd place C-25s      |
 | 09/29/2024    | Fall Series | 5.7-15 kts 88F          | Istvan              | Time Limit Exceeded      |
 | 10/13/2024    | Fall Series | TBD           |               | __PRF Race Committee - no race__       |
-| 10/20/2024    | Fall Series | TBD           |              |       |
-| 10/26/2024    | Round The Bend Regatta | TBD |              |       |    
-| 10/27/2024    | Round The Bend Regatta | TBD |              |       |        
+| 10/20/2024    | Fall Series | Light and Shifty | Guilermo      |       |
+| 10/26/2024    | Round The Bend Regatta | <4kts | Magan?  Bridget?             |  :(     |    
+| 10/27/2024    | Round The Bend Regatta | 4-5kts | Guilermo |       |        
 | 11/03/2024    | Fall Series | TBD           |              |       |
 | 11/10/2024    | Fall Series | TBD           |               |       |
-
+| 11/23/2024    | Wild Turkey | TBD | | TBD - may not be in town |
 # Where to Meet
 
-Boat is on Dock 5, Slip 20.  Will usually go up to clubhouse up to an an hour before start and then will go down to setup boat.
+Boat is on Dock 5, Slip 20.  Will usually go up to clubhouse up to an an hour before start and then will go down to setup boat around noon, leaving dock usually around 12:30 and back around 5.
