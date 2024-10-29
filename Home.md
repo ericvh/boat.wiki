@@ -26,7 +26,7 @@ Full details on ( https://austinyachtclub.net/racing-overview/ )
 | 10/20/2024    | Fall Series | Light and Shifty | Guilermo      |       |
 | ~~10/26/2024~~    | ~~Round The Bend Regatta~~ | <4kts | Magan?  Bridget?             |  __Cancelled__    |    
 | ~~10/27/2024~~    | ~~Round The Bend Regatta~~ | 4-5kts | Guilermo, Magan? | __Cancelled__       |        
-| 11/03/2024    | Fall Series | 11-12 (15-22)kts 80's | Guilermo             |       |
+| 11/03/2024    | Fall Series | 11-12 (15-22)kts 80's | Guilermo, Bridget            |       |
 | 11/10/2024    | Fall Series | TBD           |               |       |
 | 11/16/2024    | Round The Bend Regatta (Rescheduled) | TBD | TBD             |  TBD    |    
 | 11/23/2024    | Wild Turkey | TBD | | TBD - may not be in town |
