@@ -7,7 +7,7 @@ Welcome to the boat wiki!
 
 Full details on ( https://austinyachtclub.net/racing-overview/ )
 
-- Series races are on Sunday 1:30pm-5pm (leaving dock no later than noon)
+- Series races are on Satuday 1:30pm-5pm (leaving dock no later than noon)
 - Beer cans are Friday nights from 6pm-9pm (leaving dock no later than 6:30pm (for July/Aug) or leaving 6:00pm for Sept.)
 - Send me an email or put an issue in [here](https://github.com/ericvh/boat/issues/new?assignees=ericvh&labels=Crew&projects=&template=crew-request.md&title=%5BCREW%5D+%3Cname%3E+%3Cdate%28s%29%3E) if you are interested in crewing.
 
@@ -15,8 +15,15 @@ Full details on ( https://austinyachtclub.net/racing-overview/ )
 
 | Date          | Race        | Weather       | Crew          | Notes |
 | ------------- | ----------- | ------------- | ------------- |------ |
-| 01/01/2025    | Red Eye     |  |              |       |
-| 01/19/2024    | Frostbite Series   |  |             |       |
+| 01/01/2025    | Red Eye     | Clear skies, spotty wind | Solo             |       |
+| 01/18/2025    | Frostbite Series   |  | JJ            |       |
+| 01/25/2025    | | | JJ | |     
+| ~~02/01/2025~~    | Race Committee | | | |
+| 02/08/2025    | | | JJ | |      
+| 02/15/2025    | | | JJ | |
+| 02/22/2024    | | | JJ | |
+
+* Frostbite Series First Warning is 1:30, so be at dock between 12 and 12:15 to help rig (first day the skipper briefing is 12 on the patio)
 
 ## 2024
 
