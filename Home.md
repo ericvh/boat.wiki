@@ -16,7 +16,7 @@ Full details on ( https://austinyachtclub.net/racing-overview/ )
 | Date          | Race        | Weather       | Crew          | Notes |
 | ------------- | ----------- | ------------- | ------------- |------ |
 | 01/01/2025    | Red Eye     | Clear skies, spotty wind | Solo             |       |
-| 01/18/2025    | Frostbite Series   |  | JJ            |       |
+| 01/18/2025    | Frostbite Series | 7.9kts 18 gusts 55F | JJ            |       |
 | 01/25/2025    | | | JJ | |     
 | ~~02/01/2025~~    | Race Committee | | | |
 | 02/08/2025    | | | JJ | |      
