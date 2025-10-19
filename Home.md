@@ -17,10 +17,12 @@ Full details on ( https://austinyachtclub.net/racing-overview/ )
 | ------------- | ----------- | ------------- | ------------- |------ |
 | 09/14/2025 | 1 | | | Race Committee |
 | 09/21/2025 | 2 | | | traveling, not racing |
-| 09/28/2025 | 3 | | |  |
-| 10/12/2025 | 4 | | | |
-| 10/19/2025 | 5 | | | |
-| 11/02/2025 | 6 | | | May be traveling... |
+| 09/28/2025 | 3 | | Eric, David | cancelled, went out anyways |
+| 10/12/2025 | 4 | 8-10 kts | Eric, David | Good wind, bad start |
+| 10/19/2025 | 5 | 9-12 kts, gusts to 17kts | Eric, David, Jeff | |
+| 10/25/2025 | rtb | | | Round the Bend Regatta - Keel Boats |
+| 11/02/2025 | 6 | | | Will be traveling... |
+
 
 
 
