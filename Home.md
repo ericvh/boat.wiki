@@ -15,19 +15,18 @@ Full details on ( https://austinyachtclub.net/racing-overview/ )
 
 | Date          | Race        | Weather       | Crew          | Notes |
 | ------------- | ----------- | ------------- | ------------- |------ |
-| 09/14/2025 | 1 | | | Race Committee |
-| 09/21/2025 | 2 | | | traveling, not racing |
-| 09/28/2025 | 3 | | Eric, David | cancelled, went out anyways |
-| 10/12/2025 | 4 | 8-10 kts | Eric, David | Good wind, bad start |
-| 10/19/2025 | 5 | 9-12 kts, gusts to 17kts | Eric, David, Jeff | |
-| 10/25/2025 | rtb | | | Round the Bend Regatta - Keel Boats |
-| 11/02/2025 | 6 | | | Will be traveling... |
+| 01/17/2026    | Frostbite 1 |               |               |       |
+| 01/24/2026    | Frostbite 2 |               |               |Race Committee       |
+| 02/7/2026     | Frostbite 3 |               |                |       |
+| 02/14/2026    | Frostbite 4 |               |               |      |
+| 02/21/2026    | Frostbite 5 |               |               |      |
+| 02/28/2026    | Frostbite 8 |               |               |      |
 
 
 
 
-* Fall Series First Warning is 1:30, so be at dock at noon to help rig (first day the skipper briefing is 12 on the patio)
+* Frostbite Series First Warning is 1:30, so be at dock at noon to help rig (first day the skipper briefing is 12 on the patio)
 
 # Where to Meet
 
-Boat is on Dock 5, Slip 18.  Will usually go up to clubhouse up to an an hour before start and then will go down to setup boat around noon, leaving dock usually around 12:30 and back around 5.
+Boat is on Dock 5, Slip 10.  Will usually go up to clubhouse up to an an hour before start and then will go down to setup boat around noon, leaving dock usually around 12:30 and back around 5.
