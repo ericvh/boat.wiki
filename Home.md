@@ -11,7 +11,7 @@ Full details on ( https://austinyachtclub.net/racing-overview/ )
 - Beer cans are Friday nights from 6pm-9pm (leaving dock no later than 6:30pm (for July/Aug) or leaving 6:00pm for Sept.)
 - Send me an email or put an issue in [here](https://github.com/ericvh/boat/issues/new?assignees=ericvh&labels=Crew&projects=&template=crew-request.md&title=%5BCREW%5D+%3Cname%3E+%3Cdate%28s%29%3E) if you are interested in crewing.
 
-## Fall Series 2025
+## Frostbite Series 2026
 
 | Date          | Race        | Weather       | Crew          | Notes |
 | ------------- | ----------- | ------------- | ------------- |------ |
