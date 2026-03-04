@@ -18,6 +18,7 @@ Full details on ( https://austinyachtclub.net/racing-overview/ )
 | 03/22/2026    | Spring 2 |               |               |       |
 | 04/12/2026    | Spring 3 |               |                | Traveling - no race for me |
 | 04/19/2026    | Spring 4 |               |               |      |
+| 04/25/2026    | Turnback |               |               | Two days... 25 & 26th |
 | 05/03/2026    | Spring 5 |               |               |      |
 | 05/17/2026    | Spring 6 |               |               |      |
 
