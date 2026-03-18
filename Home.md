@@ -15,7 +15,7 @@ Full details on ( https://austinyachtclub.net/racing-overview/ )
 | Date          | Race        | Weather       | Crew          | Notes |
 | ------------- | ----------- | ------------- | ------------- |------ |
 | 03/15/2026    | Spring 1 |               |               | Race Committee      |
-| 03/22/2026    | Spring 2 |               |               |       |
+| 03/22/2026    | Spring 2 | 9-12 kts mid-70s | Cole              |       |
 | 04/12/2026    | Spring 3 |               |                | Traveling - no race for me |
 | 04/19/2026    | Spring 4 |               |               |      |
 | 04/25/2026    | Turnback |               |               | Two days... 25 & 26th |
